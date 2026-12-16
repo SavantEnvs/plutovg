@@ -1,0 +1,9 @@
+project: savantenvs/plutovg
+target: plutovg-parse
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/plutovg-parse/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/plutovg-parse
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,9 @@
+project: savantenvs/plutovg
+target: plutovg-font-cache
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/plutovg-font-cache/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/plutovg-font-cache
+    libfuzzer: true
+    timeout: 10
