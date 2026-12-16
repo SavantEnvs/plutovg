@@ -1,0 +1,9 @@
+project: savantenvs/plutovg
+target: plutovg-image
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/plutovg-image/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/plutovg-image
+    libfuzzer: true
+    timeout: 10
